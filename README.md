@@ -1,4 +1,3 @@
-[README_.md](https://github.com/user-attachments/files/35771638/README_.md)
 # Telco Customer Churn Prediction
 
 Predicting which customers of a telecom company are likely to leave, using the Telco Customer Churn dataset.
