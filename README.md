@@ -111,7 +111,7 @@ Install the required libraries:
 pip install pandas numpy scikit-learn matplotlib seaborn
 ```
 
-1. Download the dataset from Kaggle: `WA_Fn-UseC_-Telco-Customer-Churn.csv`.
+1. The CSV (`WA_Fn-UseC_-Telco-Customer-Churn.csv`) is included in this repo so the notebook can be run as is. The original source is the "Telco Customer Churn" dataset by BlastChar on Kaggle.
 2. Put the CSV in the same folder as the notebook.
 3. Open `Telco_Customer_Churn.ipynb` in Jupyter Notebook or Google Colab.
 4. Run all cells.
